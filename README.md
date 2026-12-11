@@ -177,4 +177,11 @@ Ipod Mp3 V2
 
 ---
 
+Ferrari Launtcher
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/f184d37a-df6e-4e9f-99fa-d62a6bedd8a8" />
+
+---
+
+More To Be Added Soon
 
